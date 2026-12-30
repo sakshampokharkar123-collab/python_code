@@ -41,3 +41,7 @@ def getmarks(std_dict):
     print("marks = ",marks)
 
     getmarks(std_dict, 100)
+
+
+
+    
